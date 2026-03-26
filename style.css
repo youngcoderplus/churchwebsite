@@ -1,16 +1,52 @@
 
-.header {
+/*.header {
+  
   background-color: red;
   color: white;
   padding: 0px;
   display: flex;
   gap: 20px;
+}*/
+
+.ticker-wrapper {
+  width: 50%;
+  overflow: hidden;
+  background: #111;
+  padding: 12px 0;
+  border-radius: 18px;
+  border: 1px solid rgb(83, 83, 83);
+  margin: auto;
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 15s linear infinite;
+}
+
+.ticker-track span {
+  white-space: nowrap;
+  font-size: 18px;
+  color: #38bdf8;
+  padding-right: 60px;
+}
+
+/* LEFT ➜ RIGHT continuous movement */
+@keyframes ticker-scroll {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0%);
+  }
 }
 
 /* Navigation styles */
 .main-nav ul {
+  width: 100vw;
   list-style: none;        /* remove bullets */
   display: flex;           /* THIS makes it horizontal */
+  justify-content: space-evenly;
   gap: 20px;               /* space between items */
   padding: 0;
   margin: 10px 0;
