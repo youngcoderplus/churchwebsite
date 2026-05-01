@@ -283,7 +283,7 @@
     background-position: center; 
     background-size: cover;
     min-height: 35vh;
-     display:flex;
-    justify-content:center;   /* horizontal center */
-    align-items:center; 
+     /*display:flex;
+    justify-content:center;   *//* horizontal center 
+    align-items:center; */
 }
