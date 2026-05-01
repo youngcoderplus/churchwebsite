@@ -137,18 +137,20 @@
 
 /* Gallery styles */
 .wrapper {
-  display: flex;
+  display: flex; 
   justify-content: space-evenly;   /* center the 3 images */
   align-items: center;
   gap: 16px;
   width: 100%;
   background-color: blue;
   flex-wrap: wrap;
+  border-radius: 10px;
 }
 
 .item {
   flex: 0 1 30%;             /* THIS is important */
   max-width: 1000px;
+  margin: 10px 0;
 }
 
 .item img {
@@ -156,6 +158,30 @@
   height: auto;
   border-radius: 26px;
   display: block;
+}
+
+.item img:hover{
+  box-shadow: 5px 5px 5px rgb(178, 224, 11);
+  transform: scale(1.1);
+}
+
+.item{
+  animation: fadeInScale linear;
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+
+@keyframes fadeInScale{
+  from{
+    opacity: 0%;
+    transfor: translate(-100px);
+    transform: scale(0.5);
+  } to {
+    opacity: 1;
+    background-color: rgb(43, 18, 131);
+    transform: translate(0);
+    transform: scale(1);
+  }
 }
 
 /* Events section */
@@ -175,6 +201,34 @@
   color: white;
   background-color: grey;
   border-radius: 10px;
+  width: 80vh;
+  margin: auto;
+  box-shadow: 5px 5px 5px rgb(178, 224, 11) ;
+  border-top: 1px solid black;
+  border-left: 1px solid black;
+  color: black;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: large;
+}
+
+.footer{
+  animation: fadeInScale linear;
+  animation-timeline: view();
+  animation-range: entry 0% cover 19%;
+  text-align: center;
+}
+
+@keyframes fadeInScale{
+  from{
+    opacity: 0%;
+    transform: translate(-100px);
+    transform: scale(0.5);
+  } to {
+    opacity: 1;
+    background-color: rgb(43, 18, 131);
+    transform: translate(0);
+    transform: scale(1);
+  }
 }
 
 /* Icons section */
@@ -198,6 +252,9 @@
   align-items: center; /* Center content horizontally */
   justify-content: center; /* Center content vertically */
   text-align: center; /* Center the text */
+  border-left: 3px solid rgb(75, 73, 73);
+  border-radius: 10px;
+  box-shadow:5px 5px 5px orangered ;
 }
 
 
@@ -226,4 +283,7 @@
     background-position: center; 
     background-size: cover;
     min-height: 35vh;
+     display:flex;
+    justify-content:center;   /* horizontal center */
+    align-items:center; 
 }

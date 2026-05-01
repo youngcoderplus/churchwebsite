@@ -5,6 +5,51 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Children</title>
     <link rel="stylesheet" href="style.css">
+<style>
+    body{
+    margin:0;
+    padding:40px;
+    background:#f5f5f5;
+    font-family:Arial, sans-serif;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:5px 5px 15px rgba(0,0,0,0.1);
+    margin-top: 19px;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+#typingText{
+    font-size:20px;
+    line-height:1.8;
+    white-space:pre-wrap;
+}
+
+.cursor{
+    display:inline-block;
+    width:3px;
+    background:black;
+    margin-left:2px;
+    animation:blink .7s infinite;
+    height:22px;
+    vertical-align:bottom;
+}
+
+@keyframes blink{
+    50%{
+        opacity:0;
+    }
+}
+</style>
 </head>
 <body>
     <header>
@@ -15,7 +60,6 @@
             <a href="events.html"><li>EVENTS</li></a>
             <a href="children.html"><li>CHILDREN & YOUTH</li></a>
             <a href="news.html"><li>NEWS</li></a>
-            <a href="sermons.html"><li>SERMONS</li></a>
             <a href="about.html"><li>ABOUT</li></a>
             <a href="metchosin.html"><li>METCHOSIN CHALLENGE</li></a>
             <a href="contact.html"><li>CONTACT</li></a>
@@ -27,41 +71,69 @@
             Children & Youth</p>
     </div>
 
-    <pre style="font-size: 18px;line-height: 1cm;font-weight: bolder;">
-        St. Mary’s has a vibrant children and youth ministry.
+<div class="container">
+    <pre id="typingText"></pre><span class="cursor"></span>
+    
+    <!-- pre style="font-size: 18px;line-height: 1cm;font-weight: bolder;">
+       
+    </pre -->
+
+                <footer class="footer">
+                    <div>
+                        <details class="menu">  <summary class="summary">&#9776 <p style="font-size: 26px;font-weight: bolder;">MENU</p></summary>
+                        <ul class="list">
+                            <a href="index.html"><li>HOME</li></a>
+                            <a href="events.html"><li>EVENTS</li></a>
+                            <a href="children.html"><li>CHILDREN & YOUTH</li></a>
+                            <a href="news.html"><li>NEWS</li></a>
+                            <a href="about.html"><li>ABOUT</li></a>
+                            <a href="metchosin.html"><li>METCHOSIN CHALLENGE</li></a>
+                            <a href="contact.html"><li>CONTACT</li></a>
+                        </ul>
+                    </details>
+                        <h2>CONTACTS</h2>
+                        <a href="tel:+254115955552">+254115955552</a> <br>
+                        <a href="mailto:victorywinter15@gmail.com">victorywinter15@gmail.com</a>
+                        <h2>OFFICE HOURS</h2>
+                        <P>Wednesday from 9:30-12:30 <br>
+                Thursday from 9:30-12:30</P>
+                            <h2>With Gratitude</h2>
+                            <p>The Diocese of British Columbia acknowledges that for thousands of years the Coast Salish, Nuu-chah-nulth, and Kwakwaka’wakw peoples have walked gently on the unceded territories where we now live, work, worship, and play. We seek a new relationship with the first peoples here, one based in honour and respect, and we thank them for their hospitality.</p>
+                    
+
+                            <footer><p> <i> Website Developed by <a target="_blank" href="https://youngcoder.vercel.app">Muturi John</a>  </i> </p></footer>
+                </footer>
+
+</div>
+
+
+
+
+<script>
+const text = ` St. Mary’s has a vibrant children and youth ministry.
 
 Our Sunday school program welcomes children of all ages and abilities. Bible stories, games and crafts keep everybody busy.  Babies, toddlers and moms are welcome to join us, or you can enjoy the service with your children together on the Cozy Corner couches.  We've got something that works for everyone.  
 Messy Church is the first Friday of the month at 5:30 pm from October to June. 
 St. Mary’s Youth (grade 4 and up) meet twice a month:
 The first Sunday of the month at 3pm for conversation and games at St. Mary's Metchosin.
-The third Sunday of the month at 3pm for sports. Meeting place wil
-    </pre>
+The third Sunday of the month at 3pm for sports. Meeting place wil`;
 
-    <footer class="footer">
-    <div>
-        <details class="menu">  <summary class="summary">&#9776 <p style="font-size: 26px;font-weight: bolder;">MENU</p></summary>
-        <ul class="list">
-            <a href="index.html"><li>HOME</li></a>
-            <a href="events.html"><li>EVENTS</li></a>
-            <a href="children.html"><li>CHILDREN & YOUTH</li></a>
-            <a href="news.html"><li>NEWS</li></a>
-            <a href="sermons.html"><li>SERMONS</li></a>
-            <a href="about.html"><li>ABOUT</li></a>
-            <a href="metchosin.html"><li>METCHOSIN CHALLENGE</li></a>
-            <a href="contact.html"><li>CONTACT</li></a>
-        </ul>
-    </details>
-        <h2>CONTACTS</h2>
-        <a href="tel:+2541159555592">+2541159555592</a> <br>
-        <a href="mailto:victorywinter15@gmail.com">victorywinter15@gmail.com</a>
-        <h2>OFFICE HOURS</h2>
-        <P>Wednesday from 9:30-12:30 <br>
-Thursday from 9:30-12:30</P>
-            <h2>With Gratitude</h2>
-            <p>The Diocese of British Columbia acknowledges that for thousands of years the Coast Salish, Nuu-chah-nulth, and Kwakwaka’wakw peoples have walked gently on the unceded territories where we now live, work, worship, and play. We seek a new relationship with the first peoples here, one based in honour and respect, and we thank them for their hospitality.</p>
-       
+let i = 0;
+const speed = 7; /* lower = faster */
 
-            <footer><p> <i> Website Developed by <a href="mailto:victorywinter15@gmail.com">Muturi John</a>  </i> </p></footer>
-</footer>
+function typeWriter(){
+    if(i < text.length){
+        document.getElementById("typingText").textContent += text.charAt(i);
+        i++;
+        setTimeout(typeWriter, speed);
+    }
+}
+
+
+
+typeWriter();
+</script>
+
+
 </body>
 </html>

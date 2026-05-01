@@ -14,12 +14,31 @@
             margin-top: 20px;
             flex-wrap: wrap;
             background-color: rgb(6, 6, 88);
+            overflow: hidden;
         }
 
         .img3{
             flex:0 1 30%;
             max-width: 1000px;
             margin-top: 100px;
+            animation: slide 0.5s linear 1;
+        }
+
+        .img3 img:hover{
+            transform: skewX(5deg);
+            box-shadow: 10px 10px 15px rgba(9, 243, 1, 0.3);
+        }
+        .img3 img{
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        @keyframes slide{
+            0%{
+                transform: translateX(100%);
+            }
+            100%{
+                transform: translateX(-300%);
+            }
         }
 
         .img3 img{
@@ -35,6 +54,68 @@
             text-align: center;
             margin-top: 10px;
         }
+
+        /*.imagenew{
+            position: relative;
+            max-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }*/
+
+        .start{
+            margin:0;
+            color:white;
+            font-size:40px;
+            font-weight: bolder;
+            -webkit-text-stroke: 2px rgb(17, 247, 9);
+        }
+
+        .maindiv{
+            margin-top: 19px;
+            display: flex;
+        }
+
+        .newsdiv{
+            padding-right: 19px;
+            border-right: 2px solid rgb(221, 29, 29);
+            max-width: 45vh;
+        }
+
+        .newsdiv img{
+            width: 40vh;
+            height: 26vh;
+        }
+
+        .textdiv{
+            padding-left: 19px;
+        }
+
+        .newtext{
+            font-size: 19px;
+            margin-left: 19px;
+            margin-left: 19px;
+        }
+
+        .maindiv{
+            animation:move 1s linear 1;
+            animation-timeline: view();
+            animation-range: entry 0% cover 19%;
+        }
+
+        @keyframes move{
+            0%{
+                transform: translateX(100%);
+            }
+            100%{
+                transform: translateX(0);
+            }
+        }
+
+        .final{
+            margin-top: 19px;
+        }
     </style>
 </head>
 <body>
@@ -44,14 +125,13 @@
             <a href="events.html"><li>EVENTS</li></a>
             <a href="children.html"><li>CHILDREN & YOUTH</li></a>
             <a href="news.html"><li>NEWS</li></a>
-            <a href="sermons.html"><li>SERMONS</li></a>
             <a href="about.html"><li>ABOUT</li></a>
             <a href="metchosin.html"><li>METCHOSIN CHALLENGE</li></a>
             <a href="contact.html"><li>CONTACT</li></a>
         </ul>
   </nav>
     
-  <div class="imgnews"></div>
+  <div class="imgnews"><p class="start">The Good News</p></div>
     <div class="image3">
         <div class="img3">
             <img src="https://dq5pwpg1q8ru0.cloudfront.net/2026/01/22/02/12/38/a752d55f-e152-498b-937a-6cbbb74abb7e/IMG_1812(1).jpg" alt="">
@@ -71,5 +151,78 @@ Bishop Anna
 Dec 9, 2025</p>
         </div>
     </div>
+
+
+    <div class="maindiv">
+        <div class="newsdiv"><img class="newsimg" src="https://dq5pwpg1q8ru0.cloudfront.net/2026/04/30/18/23/09/f779ae9a-ca49-498f-8a4b-e3a46c15f236/An%20Easter%20Message%20(1500%20x%20784%20px).jpg" alt=""></div>
+        <div class="textdiv"><h1 style="color: brown; font-size: 26px;">Easter</h1><pre class="newstext">
+            The Fourth Week of Easter Sermon from
+            Bishop Anna Read or watch Bishop Anna's 
+            sermon for the fourth week of Easter...
+        </pre></div>
+    </div>
+
+    <div class="maindiv">
+        <div class="newsdiv"><img class="newsimg" src="https://dq5pwpg1q8ru0.cloudfront.net/2026/04/30/18/23/09/f779ae9a-ca49-498f-8a4b-e3a46c15f236/An%20Easter%20Message%20(1500%20x%20784%20px).jpg" alt=""></div>
+        <div class="textdiv"><h1 style="color: brown; font-size: 26px;">Easter Message From Bishop Anna</h1><pre class="newstext">
+            Please watch Bishop Anna's Easter Message
+            Here And please Click here to read Bishop
+            Anna’s Wonderful Easter column...
+        </pre></div>
+    </div>  
+
+    <div class="maindiv">
+        <div class="newsdiv"><img class="newsimg" src="https://dq5pwpg1q8ru0.cloudfront.net/2026/04/02/20/06/42/6294de3b-b549-4a9a-95fc-66019b28d60b/Bishop%20Anna%20Easter%20Message%202026.png" alt=""></div>
+        <div class="textdiv"><h1 style="color: brown; font-size: 26px;">Holy Week Messages From Bishop Anna</h1><pre class="newstext">
+            As we journey together through these
+            holiest of days, Bishop Anna will share
+            reflections, beginning today with...
+        </pre></div>
+    </div>
+
+    <div class="maindiv">
+        <div class="newsdiv"><img class="newsimg" src="https://dq5pwpg1q8ru0.cloudfront.net/2020/11/30/13/01/21/56cbce02-681f-431a-9a4f-eb6ef3cd527f/IMG_1451.jpeg" alt=""></div>
+        <div class="textdiv"><h1 style="color: brown; font-size: 26px;">Installation of Archbishop of Canterbury Sarah Mullally</h1><pre class="newstext"> 
+            Read the News Article from the Episcopal
+            News Service Archbishop of Canterbury Sarah
+            Mullally installed in service...
+        </pre></div>
+    </div>
+
+    <div class="maindiv">
+        <div class="newsdiv"><img class="newsimg" src="https://dq5pwpg1q8ru0.cloudfront.net/2026/03/04/01/17/21/b555cc55-f942-42a3-bc66-129cd34cf02d/Gratitude%20and%20Lament%20journal.png" alt=""></div>
+        <div class="textdiv"><h1 style="color: brown; font-size: 26px;">Invitation to Lament & Gratitude</h1><pre class="newstext"> 
+            Invitation to Lament &amp; Gratitude
+            A few weeks ago, I wrote a news post
+            on an Invitation to Gratitude. This week...
+        </pre></div>
+    </div>
+    <div class="maindiv final">
+                    <footer class="footer">
+                <div>
+                    <details class="menu">  <summary class="summary">&#9776 <p style="font-size: 26px;font-weight: bolder;">MENU</p></summary>
+                    <ul class="list">
+                        <a href="index.html"><li>HOME</li></a>
+                        <a href="events.html"><li>EVENTS</li></a>
+                        <a href="children.html"><li>CHILDREN & YOUTH</li></a>
+                        <a href="news.html"><li>NEWS</li></a>
+                        <a href="about.html"><li>ABOUT</li></a>
+                        <a href="metchosin.html"><li>METCHOSIN CHALLENGE</li></a>
+                        <a href="contact.html"><li>CONTACT</li></a>
+                    </ul>
+                </details>
+                    <h2>CONTACTS</h2>
+                    <a href="tel:+254115955552">+254115955552</a> <br>
+                    <a href="mailto:victorywinter15@gmail.com">victorywinter15@gmail.com</a>
+                    <h2>OFFICE HOURS</h2>
+                    <P>Wednesday from 9:30-12:30 <br>
+            Thursday from 9:30-12:30</P>
+                        <h2>With Gratitude</h2>
+                        <p>The Diocese of British Columbia acknowledges that for thousands of years the Coast Salish, Nuu-chah-nulth, and Kwakwaka’wakw peoples have walked gently on the unceded territories where we now live, work, worship, and play. We seek a new relationship with the first peoples here, one based in honour and respect, and we thank them for their hospitality.</p>
+                
+
+                        <footer><p> <i> Website Developed by <a target="_blank" href="https://youngcoder.vercel.app">Muturi John</a>  </i> </p></footer>
+            </footer>
+</div>
 </body>
 </html>

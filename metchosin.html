@@ -5,6 +5,86 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Metchosin</title>
     <link rel="stylesheet" href="style.css">
+    <style>/*
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+            padding:40px;
+        }
+
+        .paragraph{
+            width: 0;
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: 3px solid black;
+            font-size: 24px;
+            font-weight: bold;
+            
+            animation: typing 1s steps(60, end) forwards,
+                      blink 0.7s infinite;
+        }
+
+        @keyframes typing{
+            from{
+                width:0;
+            }
+            to{
+                width:100%;
+            }
+        }
+
+        @keyframes blink{
+            50%{
+                border-color: transparent;
+            }
+        }*//*
+      .paragraph{
+    font-size:18px;
+    white-space:pre-wrap;
+    overflow:hidden;
+    border-right:3px solid black;
+    width:0;
+    animation:
+      typing 3s steps(2500,end) forwards,
+      blink .7s infinite;
+}
+
+@keyframes typing{
+    from{
+        width:0;
+    }
+
+    to{
+        width:100%;
+    }
+}
+
+@keyframes blink{
+    50%{
+        border-color:transparent;
+    }
+}*/
+
+.paragraph{
+    font-size:18px;
+    white-space:pre-wrap;
+    animation:showText 3s ease forwards;
+}
+
+@keyframes showText{
+    from{
+        opacity:0;
+        color: rgb(51, 49, 49);
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        color: rgb(7, 7, 7);
+        transform:translateY(0);
+    }
+}
+        </style>
 </head>
 <body>
     <nav class="main-nav">
@@ -13,7 +93,6 @@
             <a href="events.html"><li>EVENTS</li></a>
             <a href="children.html"><li>CHILDREN & YOUTH</li></a>
             <a href="news.html"><li>NEWS</li></a>
-            <a href="sermons.html"><li>SERMONS</li></a>
             <a href="about.html"><li>ABOUT</li></a>
             <a href="metchosin.html"><li>METCHOSIN CHALLENGE</li></a>
             <a href="contact.html"><li>CONTACT</li></a>
@@ -24,7 +103,7 @@
       <p style="text-align: center;color: rgb(97, 29, 29);font-size: 49px;font-weight: bolder;">Metchosin Challenge</p>
     </div> <br>
     
-    <pre style="font-size: 18px;">
+    <pre class="paragraph" style="font-size: 18px;">
         The Metchosin Challenge Speaker Series was started in 2017 to demonstrate the church’s involvement with world issues and challenge the community to aware of those issues so they could make better informed decisions and actions.
 
 The theme of the nineth year (2025) is Spirituality in the (Post) Modern World.
